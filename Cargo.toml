@@ -71,17 +71,17 @@ rwh_05 = { package = "raw-window-handle", version = "0.5.2", features = [
 ] }
 rwh_06 = { package = "raw-window-handle", version = "0.6", features = ["std"] }
 
-iced = { git = "https://github.com/iced-rs/iced.git", default-features = false }
-iced_runtime = { git = "https://github.com/iced-rs/iced.git" }
+iced = { git = "https://github.com/iced-rs/iced.git", default-features = false, rev = "0a34496c793fd87c235e764317351a0aacd4f6d1" }
+iced_runtime = { git = "https://github.com/iced-rs/iced.git", rev = "0a34496c793fd87c235e764317351a0aacd4f6d1" }
 #iced_style = "0.13"
-iced_core = { git = "https://github.com/iced-rs/iced.git" }
-iced_program = { git = "https://github.com/iced-rs/iced.git" }
-iced_renderer = { git = "https://github.com/iced-rs/iced.git" }
-iced_futures = { git = "https://github.com/iced-rs/iced.git" }
-iced_graphics = { git = "https://github.com/iced-rs/iced.git" }
-iced_debug = { git = "https://github.com/iced-rs/iced.git" }
-iced_devtools = { git = "https://github.com/iced-rs/iced.git" }
-iced_widget = { git = "https://github.com/iced-rs/iced.git" }
+iced_core = { git = "https://github.com/iced-rs/iced.git", rev = "0a34496c793fd87c235e764317351a0aacd4f6d1" }
+iced_program = { git = "https://github.com/iced-rs/iced.git", rev = "0a34496c793fd87c235e764317351a0aacd4f6d1" }
+iced_renderer = { git = "https://github.com/iced-rs/iced.git", rev = "0a34496c793fd87c235e764317351a0aacd4f6d1" }
+iced_futures = { git = "https://github.com/iced-rs/iced.git", rev = "0a34496c793fd87c235e764317351a0aacd4f6d1" }
+iced_graphics = { git = "https://github.com/iced-rs/iced.git", rev = "0a34496c793fd87c235e764317351a0aacd4f6d1" }
+iced_debug = { git = "https://github.com/iced-rs/iced.git", rev = "0a34496c793fd87c235e764317351a0aacd4f6d1" }
+iced_devtools = { git = "https://github.com/iced-rs/iced.git", rev = "0a34496c793fd87c235e764317351a0aacd4f6d1" }
+iced_widget = { git = "https://github.com/iced-rs/iced.git", rev = "0a34496c793fd87c235e764317351a0aacd4f6d1" }
 window_clipboard = "0.4.1"
 
 bitflags = "2.9.0"
